@@ -30,6 +30,7 @@ var numero_falso = "25";
 var numero_convertido = (Number(numero_falso)+5) // Number
 console.log(numero_convertido);
 console.log(typeof (numero_convertido));
+//console.log(Number(numero_falso)+5)
 
 console.log(parseInt(numero_convertido)); // Convierte a entero
 console.log(parseFloat(numero_convertido)); // Convierte a decimal
