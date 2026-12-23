@@ -32,3 +32,4 @@ camiseta = 9;
 
 console.log(pais, figura, camiseta);
 >>>>>>> Stashed changes
+ 
