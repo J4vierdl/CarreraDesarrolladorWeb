@@ -18,3 +18,17 @@ camiseta = 9;
 console.log(pais, figura, camiseta);
 console.log(pais_y_figura);
 
+<<<<<<< Updated upstream
+=======
+/*Tambien podemos declarar variables con let y const pero hay diferencias*/
+
+let prueba = "Hola"; // let tiene un alcance de bloque
+
+const figura = "Suarez"; // const es una constante, no puede cambiar su valor
+
+pais = 'Brasil'; // Podemos cambiar el valor de pais
+figura = 'Ronaldo';
+camiseta = 9;
+
+console.log(pais, figura, camiseta);
+>>>>>>> Stashed changes
